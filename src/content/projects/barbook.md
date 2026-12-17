@@ -4,13 +4,13 @@ summary: App web para bares y bartenders que guarda las recetas de cócteles con
 icon: 🍸
 accent: '#14b8a6'
 status: produccion
-statusNote: En uso por un bar piloto
+statusNote: En uso por un bar piloto · tiene demo sin registro
 category: Web app / SaaS
 year: 2026
 order: 5
 stack: [Next.js, TypeScript, tRPC, Zod, Prisma, PostgreSQL, Neon, Auth.js, Vercel, Vitest, Playwright]
 links:
-  live: https://bar-book-web.vercel.app
+  live: https://bar-book-web.vercel.app/auth
 highlights:
   - Costeo de cada receta a partir del precio y la unidad de cada ingrediente, con precio sugerido y margen.
   - Exportación de varias recetas a Excel con hoja resumen y una hoja por receta, y fichas en PDF.
@@ -23,7 +23,8 @@ nadie actualiza. BarBook junta las recetas y los costos en un solo lugar: se reg
 ingredientes con su presentación y precio, se arman las recetas y la app calcula el costo por
 trago, el precio sugerido y la ganancia esperada.
 
-Hoy la usa un amigo en su bar como piloto en producción.
+Hoy la usa un amigo en su bar como piloto en producción. Para verla sin crear cuenta, en la
+entrada está el botón **Try Demo**, que abre un bar de ejemplo con recetas ya cargadas.
 
 ## Qué incluye
 
