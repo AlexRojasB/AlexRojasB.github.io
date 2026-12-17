@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getProjects } from '../projects';
+import { site } from '../site';
+
+const projects = await getProjects();
+---
+<Base>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">{site.role} · {site.location}</p>
+      <h1>Hola, soy {site.name.split(' ')[0]}.</h1>
+      <p class="lead">{site.tagline}</p>
+      <div class="actions">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href={site.links.github}>GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <div class="container">
+      <h2 class="section-title">Proyectos</h2>
+      <p class="section-sub">Aplicaciones y herramientas que he construido por interés propio. Voy agregando más conforme están listos.</p>
+      <div class="grid">
+        {projects.map((p) => <ProjectCard project={p} />)}
+      </div>
+    </div>
+  </section>
+
+  {site.about && (
+    <section id="sobre-mi" class="about">
+      <div class="container">
+        <h2 class="section-title">Sobre mí</h2>
+        <p>{site.about}</p>
+      </div>
+    </section>
+  )}
+
+  <section id="stack">
+    <div class="container">
+      <h2 class="section-title">Tecnologías</h2>
+      <p class="section-sub">Lo que más uso en estos proyectos.</p>
+      <ul class="chips">
+        {site.skills.map((s) => <li>{s}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-sub">¿Te interesa algún proyecto o quieres conversar?</p>
+      <div class="actions">
+        <a class="btn" href={site.links.github}>GitHub</a>
+        {site.links.linkedin && <a class="btn" href={site.links.linkedin}>LinkedIn</a>}
+        {site.links.email && <a class="btn primary" href={`mailto:${site.links.email}`}>Escríbeme</a>}
+      </div>
+    </div>
+  </section>
+</Base>

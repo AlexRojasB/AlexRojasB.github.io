@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { statusLabels } from '../status';
+
+interface Props { project: CollectionEntry<'projects'> }
+const { project } = Astro.props;
+const d = project.data;
+---
+<a class="card" href={`/proyectos/${project.id}/`} style={`--accent: ${d.accent}`}>
+  <div class="card-top">
+    <span class="icon" aria-hidden="true">{d.icon}</span>
+    <span class={`badge ${d.status}`}>{statusLabels[d.status]}</span>
+  </div>
+  <div>
+    <h3>{d.title}</h3>
+    <small style="color: var(--muted)">{d.category}</small>
+  </div>
+  <p>{d.summary}</p>
+  <ul class="chips" aria-label="Tecnologías">
+    {d.stack.slice(0, 5).map((t) => <li>{t}</li>)}
+  </ul>
+  <span class="more">Ver proyecto →</span>
+</a>
