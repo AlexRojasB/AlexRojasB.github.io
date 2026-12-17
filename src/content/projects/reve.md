@@ -3,8 +3,8 @@ title: ReVe
 summary: App móvil para llevar el mantenimiento del vehículo. Registra cambios de aceite, frenos, fluidos, combustible y kilometraje, funciona sin internet y sincroniza con la nube cuando hay conexión.
 icon: 🚗
 accent: '#0ea5e9'
-status: en-desarrollo
-statusNote: En uso real en Android
+status: produccion
+statusNote: En uso en Android, aún no publicada en tiendas
 category: App móvil
 order: 2
 stack: [.NET MAUI, .NET 10, MVVM, EF Core, SQLite, Supabase, Azure Blob Storage]

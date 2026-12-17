@@ -18,15 +18,14 @@ const { Content } = await render(project);
     <header class="project-hero">
       <div class="container">
         <a class="back" href="/#proyectos">← Todos los proyectos</a>
-        <span class="icon" aria-hidden="true">{d.icon}</span>
+        <div class="emoji" aria-hidden="true">{d.icon}</div>
         <h1>{d.title}</h1>
         <p class="lead">{d.summary}</p>
         <div class="meta">
-          <span class={`badge ${d.status}`}>{statusLabels[d.status]}</span>
+          <span class={`status ${d.status}`}>{statusLabels[d.status]}</span>
           {d.statusNote && <span>{d.statusNote}</span>}
-          <span>· {d.category}</span>
         </div>
-        <div class="actions" style="margin-top: 24px">
+        <div class="actions" style="margin-top: 28px">
           {d.links.live && <a class="btn primary" href={d.links.live}>Abrir sitio</a>}
           {d.links.repo && <a class="btn" href={d.links.repo}>Código en GitHub</a>}
           {d.links.docs && <a class="btn" href={d.links.docs}>Documentación</a>}
@@ -35,15 +34,16 @@ const { Content } = await render(project);
     </header>
     <div class="container">
       {d.highlights.length > 0 && (
-        <ul class="highlights">
-          {d.highlights.map((h) => <li>{h}</li>)}
-        </ul>
+        <ul class="highlights">{d.highlights.map((h) => <li>{h}</li>)}</ul>
       )}
-      <ul class="chips" aria-label="Tecnologías">
-        {d.stack.map((t) => <li>{t}</li>)}
-      </ul>
-      <div class="prose">
-        <Content />
+      <div class="detail-grid">
+        <div class="prose"><Content /></div>
+        <aside class="side">
+          <h3>Tipo</h3>
+          <p style="margin: 0 0 20px">{d.category}</p>
+          <h3>Tecnologías</h3>
+          <ul>{d.stack.map((t) => <li>{t}</li>)}</ul>
+        </aside>
       </div>
     </div>
   </article>

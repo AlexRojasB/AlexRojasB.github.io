@@ -3,8 +3,8 @@ title: detallito.love
 summary: Web minimalista para el Día del Amor y la Amistad. Cada persona arma su ramo o su caja de bombones, comparte el enlace y sus amigos le dejan flores, bombones o cartas secretas que se abren el 14 de febrero.
 icon: 💌
 accent: '#e11d48'
-status: proximamente
-statusNote: Lanzamiento el 27 de enero de 2027
+status: produccion
+statusNote: Los mensajes se abren el 14 de febrero
 category: Web app
 year: 2026
 order: 1
