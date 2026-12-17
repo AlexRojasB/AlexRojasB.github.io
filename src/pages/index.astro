@@ -9,7 +9,7 @@ const projects = await getProjects();
 <Base>
   <section class="hero">
     <div class="container">
-      <p class="eyebrow">{site.role} · {site.location}</p>
+      <p class="eyebrow">{site.role} · {site.location}{site.available && <span class="badge produccion" style="margin-left:10px">Disponible para proyectos</span>}</p>
       <h1>Hola, soy {site.name.split(' ')[0]}.</h1>
       <p class="lead">{site.tagline}</p>
       <div class="actions">
@@ -29,11 +29,23 @@ const projects = await getProjects();
     </div>
   </section>
 
-  {site.about && (
+  {site.about.length > 0 && (
     <section id="sobre-mi" class="about">
       <div class="container">
         <h2 class="section-title">Sobre mí</h2>
-        <p>{site.about}</p>
+        {site.about.map((p) => <p>{p}</p>)}
+        <h3 class="sub">Experiencia</h3>
+        <ol class="timeline">
+          {site.experience.map((e) => (
+            <li>
+              <div class="tl-head"><strong>{e.company}</strong><span>{e.years}</span></div>
+              <div class="tl-role">{e.role}</div>
+              <p>{e.summary}</p>
+            </li>
+          ))}
+        </ol>
+        <h3 class="sub">Industrias y clientes</h3>
+        <ul class="chips">{site.industries.map((i) => <li>{i}</li>)}</ul>
       </div>
     </section>
   )}

@@ -91,3 +91,10 @@ section { padding: 48px 0; }
 .highlights li { padding: 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); }
 .prose { max-width: 68ch; font-size: 1.05rem; }
 .prose h2 { margin-top: 40px; letter-spacing: -0.01em; }
+
+.about .sub { font-size: 1.15rem; margin: 40px 0 16px; }
+.timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; max-width: 720px; }
+.timeline li { padding: 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--brand); }
+.tl-head { display: flex; justify-content: space-between; gap: 12px; }
+.tl-head span, .tl-role { color: var(--muted); font-size: 0.95rem; }
+.timeline p { margin: 8px 0 0; font-size: 1rem; }

@@ -33,7 +33,7 @@ const year = new Date().getFullYear();
         <a class="logo" href="/">{site.name}</a>
         <nav class="nav" aria-label="Principal">
           <a href="/#proyectos">Proyectos</a>
-          {site.about && <a href="/#sobre-mi">Sobre mí</a>}
+          {site.about.length > 0 && <a href="/#sobre-mi">Sobre mí</a>}
           <a href="/#contacto">Contacto</a>
         </nav>
       </div>
@@ -44,7 +44,7 @@ const year = new Date().getFullYear();
     <footer class="site-footer">
       <div class="container">
         <span>© {year} {site.name}</span>
-        <a href={site.links.github} rel="me">GitHub</a>
+        <span style="display:flex;gap:16px"><a href={site.links.github} rel="me">GitHub</a><a href={site.links.linkedin} rel="me">LinkedIn</a></span>
       </div>
     </footer>
   </body>
