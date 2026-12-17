@@ -7,17 +7,16 @@ const { project } = Astro.props;
 const d = project.data;
 ---
 <a class="card" href={`/proyectos/${project.id}/`} style={`--accent: ${d.accent}`}>
-  <div class="card-top">
-    <span class="icon" aria-hidden="true">{d.icon}</span>
-    <span class={`badge ${d.status}`}>{statusLabels[d.status]}</span>
+  <div class="cover">
+    <span class="emoji" aria-hidden="true">{d.icon}</span>
+    <span class={`status ${d.status}`}>{statusLabels[d.status]}</span>
   </div>
-  <div>
+  <div class="card-body">
+    <span class="card-cat">{d.category}</span>
     <h3>{d.title}</h3>
-    <small style="color: var(--muted)">{d.category}</small>
+    <p>{d.summary}</p>
+    <div class="stackline" aria-label="Tecnologías">
+      {d.stack.slice(0, 4).map((t) => <span>{t}</span>)}
+    </div>
   </div>
-  <p>{d.summary}</p>
-  <ul class="chips" aria-label="Tecnologías">
-    {d.stack.slice(0, 5).map((t) => <li>{t}</li>)}
-  </ul>
-  <span class="more">Ver proyecto →</span>
 </a>

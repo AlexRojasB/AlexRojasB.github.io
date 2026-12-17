@@ -18,6 +18,7 @@ const year = new Date().getFullYear();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#0b0d12" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
@@ -30,11 +31,12 @@ const year = new Date().getFullYear();
     <a class="skip" href="#main">Saltar al contenido</a>
     <header class="site-header">
       <div class="container">
-        <a class="logo" href="/">{site.name}</a>
+        <a class="logo" href="/"><span class="logo-mark">AR</span><span class="logo-name">{site.name}</span></a>
         <nav class="nav" aria-label="Principal">
           <a href="/#proyectos">Proyectos</a>
-          {site.about.length > 0 && <a href="/#sobre-mi">Sobre mí</a>}
-          <a href="/#contacto">Contacto</a>
+          <a class="hide-sm" href="/#sobre-mi">Sobre mí</a>
+          <a class="hide-sm" href="/#contacto">Contacto</a>
+          {site.links.kofi && <a class="btn kofi sm" href={site.links.kofi}>☕ Ko-fi</a>}
         </nav>
       </div>
     </header>
@@ -43,8 +45,12 @@ const year = new Date().getFullYear();
     </main>
     <footer class="site-footer">
       <div class="container">
-        <span>© {year} {site.name}</span>
-        <span style="display:flex;gap:16px"><a href={site.links.github} rel="me">GitHub</a><a href={site.links.linkedin} rel="me">LinkedIn</a></span>
+        <span>© {year} {site.name} · Hecho en {site.location}</span>
+        <nav aria-label="Redes">
+          <a href={site.links.github} rel="me">GitHub</a>
+          {site.links.linkedin && <a href={site.links.linkedin} rel="me">LinkedIn</a>}
+          {site.links.kofi && <a href={site.links.kofi}>Ko-fi</a>}
+        </nav>
       </div>
     </footer>
   </body>

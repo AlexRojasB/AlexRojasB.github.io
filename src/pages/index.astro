@@ -5,69 +5,94 @@ import { getProjects } from '../projects';
 import { site } from '../site';
 
 const projects = await getProjects();
+const live = projects.filter((p) => p.data.status === 'produccion').length;
 ---
 <Base>
   <section class="hero">
     <div class="container">
-      <p class="eyebrow">{site.role} · {site.location}{site.available && <span class="badge produccion" style="margin-left:10px">Disponible para proyectos</span>}</p>
-      <h1>Hola, soy {site.name.split(' ')[0]}.</h1>
+      {site.available && <span class="pill"><span class="dot"></span>Disponible para proyectos · {site.location}</span>}
+      <h1>Hola, soy {site.name.split(' ')[0]}.<br /><span class="grad">{site.role}.</span></h1>
       <p class="lead">{site.tagline}</p>
       <div class="actions">
         <a class="btn primary" href="#proyectos">Ver proyectos</a>
-        <a class="btn" href={site.links.github}>GitHub</a>
+        <a class="btn" href="#contacto">Contactar</a>
+      </div>
+      <div class="stats">
+        <div><strong>12</strong><span>años de experiencia</span></div>
+        <div><strong>{projects.length}</strong><span>proyectos propios</span></div>
+        <div><strong>{live}</strong><span>en producción</span></div>
       </div>
     </div>
   </section>
 
   <section id="proyectos">
     <div class="container">
-      <h2 class="section-title">Proyectos</h2>
-      <p class="section-sub">Aplicaciones y herramientas que he construido por interés propio. Voy agregando más conforme están listos.</p>
-      <div class="grid">
+      <p class="kicker">Proyectos</p>
+      <h2 class="section-title">Lo que he construido</h2>
+      <p class="section-sub">Aplicaciones y herramientas que hago por interés propio. Voy agregando más conforme están listos.</p>
+      <div class="bento">
         {projects.map((p) => <ProjectCard project={p} />)}
       </div>
     </div>
   </section>
 
   {site.about.length > 0 && (
-    <section id="sobre-mi" class="about">
+    <section id="sobre-mi">
       <div class="container">
-        <h2 class="section-title">Sobre mí</h2>
-        {site.about.map((p) => <p>{p}</p>)}
-        <h3 class="sub">Experiencia</h3>
-        <ol class="timeline">
-          {site.experience.map((e) => (
-            <li>
-              <div class="tl-head"><strong>{e.company}</strong><span>{e.years}</span></div>
-              <div class="tl-role">{e.role}</div>
-              <p>{e.summary}</p>
-            </li>
-          ))}
-        </ol>
-        <h3 class="sub">Industrias y clientes</h3>
-        <ul class="chips">{site.industries.map((i) => <li>{i}</li>)}</ul>
+        <p class="kicker">Sobre mí</p>
+        <h2 class="section-title">Trayectoria</h2>
+        <div class="about-grid" style="margin-top: 40px">
+          <div class="prose-lg">{site.about.map((p) => <p>{p}</p>)}</div>
+          <ol class="timeline">
+            {site.experience.map((e) => (
+              <li>
+                <span class="tl-years">{e.years}</span>
+                <h3>{e.company}</h3>
+                <div class="tl-role">{e.role}</div>
+                <p>{e.summary}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
     </section>
   )}
 
+  <section id="clientes">
+    <div class="container">
+      <p class="kicker">Clientes e industrias</p>
+      <h2 class="section-title">Con quién he trabajado</h2>
+      <p class="section-sub">Proyectos para empresas de sectores muy distintos.</p>
+      <div class="wall">
+        {site.industries.map((i) => <div><strong>{i.name}</strong>{i.detail && <span>{i.detail}</span>}</div>)}
+      </div>
+    </div>
+  </section>
+
   <section id="stack">
     <div class="container">
-      <h2 class="section-title">Tecnologías</h2>
-      <p class="section-sub">Lo que más uso en estos proyectos.</p>
-      <ul class="chips">
-        {site.skills.map((s) => <li>{s}</li>)}
-      </ul>
+      <p class="kicker">Tecnologías</p>
+      <h2 class="section-title">Con qué trabajo</h2>
+      <div class="tech" style="margin-top: 40px">
+        {site.techGroups.map((g) => (
+          <div><h3>{g.name}</h3><ul>{g.items.map((i) => <li>{i}</li>)}</ul></div>
+        ))}
+      </div>
     </div>
   </section>
 
   <section id="contacto">
     <div class="container">
-      <h2 class="section-title">Contacto</h2>
-      <p class="section-sub">¿Te interesa algún proyecto o quieres conversar?</p>
-      <div class="actions">
-        <a class="btn" href={site.links.github}>GitHub</a>
-        {site.links.linkedin && <a class="btn" href={site.links.linkedin}>LinkedIn</a>}
-        {site.links.email && <a class="btn primary" href={`mailto:${site.links.email}`}>Escríbeme</a>}
+      <div class="contact">
+        <p class="kicker">Contacto</p>
+        <h2>¿Conversamos?</h2>
+        <p>Si te interesa algún proyecto, quieres trabajar conmigo o solo saludar, escríbeme. Y si algo de lo que hago te sirve, puedes invitarme un café.</p>
+        <div class="actions">
+          {site.links.email && <a class="btn primary" href={`mailto:${site.links.email}`}>Escríbeme</a>}
+          {site.links.linkedin && <a class="btn" href={site.links.linkedin}>LinkedIn</a>}
+          <a class="btn" href={site.links.github}>GitHub</a>
+          {site.links.kofi && <a class="btn kofi" href={site.links.kofi}>☕ Invítame un café</a>}
+        </div>
       </div>
     </div>
   </section>

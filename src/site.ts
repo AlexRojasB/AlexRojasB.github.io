@@ -28,12 +28,27 @@ export const site = {
         'Lideré el equipo de desarrollo móvil que creó tres apps con Xamarin.Forms, entre ellas Crew2 e InstallerX, con las que Home Depot se sumó como cliente.',
     },
   ],
-  industries: ['ERP', 'Reparación de motores marinos', 'Gestión de almacenes', 'Retail (Home Depot)', 'Adquisición de talento (Adia)', 'Gestión de concesionarios (Autosoft)', 'AHP', 'Cumplimiento de órdenes tributarias'],
-  // Tecnologías principales, según los proyectos publicados.
-  skills: ['.NET / C#', 'ASP.NET Core', '.NET MAUI', 'Angular', 'SvelteKit', 'Astro', 'PostgreSQL', 'Supabase', 'Railway', 'Cloudflare'],
+  industries: [
+    { name: 'Home Depot', detail: 'Retail · apps móviles' },
+    { name: 'Adia', detail: 'Adquisición de talento' },
+    { name: 'Autosoft', detail: 'Gestión de concesionarios' },
+    { name: 'AHP', detail: '' },
+    { name: 'ERP', detail: 'Sistemas empresariales' },
+    { name: 'Motores marinos', detail: 'Servicio y reparación' },
+    { name: 'Almacenes', detail: 'Gestión de inventario' },
+    { name: 'Órdenes tributarias', detail: 'Cumplimiento y despacho' },
+  ],
+  // Tecnologías principales, agrupadas.
+  techGroups: [
+    { name: 'Backend', items: ['C# / .NET', 'ASP.NET Core', 'EF Core', 'APIs REST'] },
+    { name: 'Móvil', items: ['.NET MAUI', 'Xamarin.Forms', 'PWA'] },
+    { name: 'Frontend', items: ['Angular', 'SvelteKit', 'Astro', 'Three.js'] },
+    { name: 'Datos y nube', items: ['PostgreSQL', 'SQLite', 'Supabase', 'Railway', 'Cloudflare', 'Azure'] },
+  ],
   links: {
     github: 'https://github.com/AlexRojasB',
     linkedin: 'https://www.linkedin.com/in/alexanderrojas-b',
-    email: 'alexrrojas.b@gmail.com'
+    email: 'alexrrojas.b@gmail.com',
+    kofi: 'https://ko-fi.com/arrojasb'
   },
 };
