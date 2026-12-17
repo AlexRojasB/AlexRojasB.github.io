@@ -1,0 +1,50 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getProjects } from '../../projects';
+import { statusLabels } from '../../status';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}
+
+const { project } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+---
+<Base title={d.title} description={d.summary}>
+  <article style={`--accent: ${d.accent}`}>
+    <header class="project-hero">
+      <div class="container">
+        <a class="back" href="/#proyectos">← Todos los proyectos</a>
+        <span class="icon" aria-hidden="true">{d.icon}</span>
+        <h1>{d.title}</h1>
+        <p class="lead">{d.summary}</p>
+        <div class="meta">
+          <span class={`badge ${d.status}`}>{statusLabels[d.status]}</span>
+          {d.statusNote && <span>{d.statusNote}</span>}
+          <span>· {d.category}</span>
+        </div>
+        <div class="actions" style="margin-top: 24px">
+          {d.links.live && <a class="btn primary" href={d.links.live}>Abrir sitio</a>}
+          {d.links.repo && <a class="btn" href={d.links.repo}>Código en GitHub</a>}
+          {d.links.docs && <a class="btn" href={d.links.docs}>Documentación</a>}
+        </div>
+      </div>
+    </header>
+    <div class="container">
+      {d.highlights.length > 0 && (
+        <ul class="highlights">
+          {d.highlights.map((h) => <li>{h}</li>)}
+        </ul>
+      )}
+      <ul class="chips" aria-label="Tecnologías">
+        {d.stack.map((t) => <li>{t}</li>)}
+      </ul>
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+  </article>
+</Base>
