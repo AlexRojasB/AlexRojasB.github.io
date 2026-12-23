@@ -1,6 +1,8 @@
 ---
 title: CR Fuel Scraper
 summary: API abierta con los precios oficiales de combustible de Costa Rica. Toma los datos de RECOPE y ARESEP, los valida entre fuentes y los expone en una API REST con historial.
+cover: /covers/cr-fuel-scraper.svg
+coverAlt: Tablero de precios de combustible y respuesta de la API
 icon: ⛽
 accent: '#f59e0b'
 status: produccion

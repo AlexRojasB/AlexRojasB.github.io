@@ -8,7 +8,7 @@ const d = project.data;
 ---
 <a class="card" href={`/proyectos/${project.id}/`} style={`--accent: ${d.accent}`}>
   <div class="cover">
-    <span class="emoji" aria-hidden="true">{d.icon}</span>
+    {d.cover ? <img src={d.cover} alt={d.coverAlt ?? ''} loading="lazy" decoding="async" width="1200" height="630" /> : <span class="emoji" aria-hidden="true">{d.icon}</span>}
     <span class={`status ${d.status}`}>{statusLabels[d.status]}</span>
   </div>
   <div class="card-body">

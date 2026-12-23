@@ -33,6 +33,7 @@ const { Content } = await render(project);
       </div>
     </header>
     <div class="container">
+      {d.cover && <img class="detail-cover" src={d.cover} alt={d.coverAlt ?? ''} width="1200" height="630" />}
       {d.highlights.length > 0 && (
         <ul class="highlights">{d.highlights.map((h) => <li>{h}</li>)}</ul>
       )}
