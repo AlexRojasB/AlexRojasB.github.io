@@ -41,9 +41,9 @@ export const site = {
   // Tecnologías principales, agrupadas.
   techGroups: [
     { name: 'Backend', items: ['C# / .NET', 'ASP.NET Core', 'EF Core', 'APIs REST'] },
-    { name: 'Móvil', items: ['.NET MAUI', 'Xamarin.Forms', 'PWA'] },
-    { name: 'Frontend', items: ['Angular', 'SvelteKit', 'Astro', 'Three.js'] },
-    { name: 'Datos y nube', items: ['PostgreSQL', 'SQLite', 'Supabase', 'Railway', 'Cloudflare', 'Azure'] },
+    { name: 'Móvil', items: ['.NET MAUI', 'Xamarin.Forms', 'React Native', 'Kotlin', 'Swift', 'PWA'] },
+    { name: 'Frontend', items: ['Angular', 'React', 'SvelteKit', 'Astro', 'Three.js'] },
+    { name: 'Datos y nube', items: ['PostgreSQL', 'SQLite', 'Supabase', 'Railway', 'Cloudflare', 'Azure', 'AWS Lambda'] },
   ],
   links: {
     github: 'https://github.com/AlexRojasB',
