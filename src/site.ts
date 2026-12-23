@@ -32,7 +32,7 @@ export const site = {
     { name: 'Home Depot', detail: 'Retail · apps móviles' },
     { name: 'Adia', detail: 'Adquisición de talento' },
     { name: 'Autosoft', detail: 'Gestión de concesionarios' },
-    { name: 'AHP', detail: '' },
+    { name: 'AHP', detail: 'Academic HealthPlans · seguros médicos estudiantiles' },
     { name: 'ERP', detail: 'Sistemas empresariales' },
     { name: 'Motores marinos', detail: 'Servicio y reparación' },
     { name: 'Almacenes', detail: 'Gestión de inventario' },
