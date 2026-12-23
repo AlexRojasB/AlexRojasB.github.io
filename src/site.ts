@@ -32,7 +32,7 @@ export const site = {
     { name: 'Home Depot', detail: 'Retail · apps móviles' },
     { name: 'Adia', detail: 'Adquisición de talento' },
     { name: 'Autosoft', detail: 'Gestión de concesionarios' },
-    { name: 'AHP', detail: '' },
+    { name: 'AHP', detail: 'Academic HealthPlans · seguros médicos estudiantiles' },
     { name: 'ERP', detail: 'Sistemas empresariales' },
     { name: 'Motores marinos', detail: 'Servicio y reparación' },
     { name: 'Almacenes', detail: 'Gestión de inventario' },
@@ -41,9 +41,9 @@ export const site = {
   // Tecnologías principales, agrupadas.
   techGroups: [
     { name: 'Backend', items: ['C# / .NET', 'ASP.NET Core', 'EF Core', 'APIs REST'] },
-    { name: 'Móvil', items: ['.NET MAUI', 'Xamarin.Forms', 'PWA'] },
-    { name: 'Frontend', items: ['Angular', 'SvelteKit', 'Astro', 'Three.js'] },
-    { name: 'Datos y nube', items: ['PostgreSQL', 'SQLite', 'Supabase', 'Railway', 'Cloudflare', 'Azure'] },
+    { name: 'Móvil', items: ['.NET MAUI', 'Xamarin.Forms', 'React Native', 'Kotlin', 'Swift', 'PWA'] },
+    { name: 'Frontend', items: ['Angular', 'React', 'SvelteKit', 'Astro', 'Three.js'] },
+    { name: 'Datos y nube', items: ['PostgreSQL', 'SQLite', 'Supabase', 'Railway', 'Cloudflare', 'Azure', 'AWS Lambda'] },
   ],
   links: {
     github: 'https://github.com/AlexRojasB',
