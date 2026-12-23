@@ -1,8 +1,10 @@
 ---
 title: Game Library
 summary: Biblioteca personal de videojuegos y juegos de mesa. Importa tu colección de Steam, registra lo que juegas y deja que un sorteo te ayude a escoger el siguiente juego.
+cover: /covers/game-library.svg
+coverAlt: Logo de Game Library con portadas de juegos y un dado
 icon: 🎲
-accent: '#8b5cf6'
+accent: '#d98552'
 status: beta
 statusNote: MVP en QA privado
 category: Web app / PWA

@@ -1,8 +1,10 @@
 ---
 title: ReVe
 summary: App móvil para llevar el mantenimiento del vehículo. Registra cambios de aceite, frenos, fluidos, combustible y kilometraje, funciona sin internet y sincroniza con la nube cuando hay conexión.
+cover: /covers/reve.svg
+coverAlt: Logo de ReVe junto a una pantalla de la app con la vida del aceite al 72 %
 icon: 🚗
-accent: '#0ea5e9'
+accent: '#38bdf8'
 status: produccion
 statusNote: En uso en Android, aún no publicada en tiendas
 category: App móvil

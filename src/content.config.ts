@@ -10,6 +10,8 @@ const projects = defineCollection({
     title: z.string(),
     summary: z.string(),
     icon: z.string().default('✦'),
+    cover: z.string().optional(),
+    coverAlt: z.string().optional(),
     accent: z.string().default('#6366f1'),
     status: z.enum(['produccion', 'en-desarrollo', 'beta', 'pausado', 'proximamente']),
     statusNote: z.string().optional(),

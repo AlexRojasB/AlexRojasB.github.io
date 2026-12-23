@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="15%" cy="10%" r="100%"><stop offset="0" stop-color="#0f3d3a"/><stop offset="1" stop-color="#060d0d"/></radialGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- cocktail glass -->
+  <g transform="translate(150 110)">
+    <path d="M0 0 H300 L150 170 Z" fill="none" stroke="#ccfbf1" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M40 46 H260 L150 170 Z" fill="url(#drink)"/>
+    <line x1="150" y1="170" x2="150" y2="330" stroke="#ccfbf1" stroke-width="8"/>
+    <line x1="80" y1="336" x2="220" y2="336" stroke="#ccfbf1" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="250" cy="20" r="34" fill="#a3e635" stroke="#365314" stroke-width="4"/>
+    <path d="M250 -14 V54 M216 20 H284 M226 -4 L274 44 M274 -4 L226 44" stroke="#365314" stroke-width="3"/>
+    <line x1="60" y1="-40" x2="190" y2="120" stroke="#f472b6" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="530" font-family="system-ui,sans-serif" font-size="64" font-weight="800" fill="#f0fdfa">BarBook</text>
+  <text x="122" y="574" font-family="system-ui,sans-serif" font-size="26" fill="#8ccfc6">Recetas con su costo real</text>
+  <!-- recipe cost card -->
+  <g transform="translate(620 90)" font-family="system-ui,sans-serif">
+    <rect width="480" height="450" rx="28" fill="#0d1a1a" stroke="#1f3b39" stroke-width="3"/>
+    <text x="36" y="66" font-size="30" font-weight="700" fill="#f0fdfa">Margarita</text>
+    <rect x="330" y="38" width="114" height="36" rx="18" fill="#134e4a"/><text x="387" y="63" text-anchor="middle" font-size="18" fill="#5eead4">Clásicos</text>
+    <g font-size="20" fill="#99b8b4">
+      <text x="36" y="126">Tequila · 45 ml</text><rect x="300" y="112" width="144" height="10" rx="5" fill="#1f3b39"/><rect x="300" y="112" width="100" height="10" rx="5" fill="#14b8a6"/>
+      <text x="36" y="172">Triple sec · 20 ml</text><rect x="300" y="158" width="144" height="10" rx="5" fill="#1f3b39"/><rect x="300" y="158" width="46" height="10" rx="5" fill="#14b8a6"/>
+      <text x="36" y="218">Limón · 25 ml</text><rect x="300" y="204" width="144" height="10" rx="5" fill="#1f3b39"/><rect x="300" y="204" width="20" height="10" rx="5" fill="#14b8a6"/>
+    </g>
+    <line x1="36" y1="252" x2="444" y2="252" stroke="#1f3b39" stroke-width="2"/>
+    <g font-size="18" fill="#6f918d"><text x="36" y="292">Costo por trago</text><text x="186" y="292">Precio sugerido</text><text x="336" y="292">Margen</text></g>
+    <g font-size="34" font-weight="800"><text x="36" y="338" fill="#f0fdfa">₡</text><text x="186" y="338" fill="#f0fdfa">₡</text><text x="336" y="338" fill="#a3e635">%</text></g>
+    <rect x="36" y="374" width="190" height="48" rx="14" fill="#14b8a6"/><text x="131" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#042f2e">Exportar Excel</text>
+    <rect x="240" y="374" width="120" height="48" rx="14" fill="none" stroke="#2dd4bf" stroke-width="2"/><text x="300" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#5eead4">PDF</text>
+  </g>
+</svg>

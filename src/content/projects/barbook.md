@@ -1,6 +1,8 @@
 ---
 title: BarBook
 summary: App web para bares y bartenders que guarda las recetas de cócteles con su costo real. Calcula costo por trago, precio sugerido y ganancia esperada, y exporta las recetas a Excel y PDF.
+cover: /covers/barbook.svg
+coverAlt: Copa de cóctel junto a una ficha de receta con costo, precio sugerido y margen
 icon: 🍸
 accent: '#14b8a6'
 status: produccion
